@@ -5,7 +5,7 @@ A curated directory of budgeting, expense-tracking, net-worth and investment-tra
 ## 📑 Table of Contents
 
 - [Bills & Subscriptions (1)](#bills--subscriptions)
-- [Budgeting Apps (9)](#budgeting-apps)
+- [Budgeting Apps (11)](#budgeting-apps)
 - [Expense Trackers (1)](#expense-trackers)
 - [Net-Worth & Investment Tracking (4)](#net-worth--investment-tracking)
 - [Open-Source & Self-Hosted (5)](#open-source--self-hosted)
@@ -22,6 +22,8 @@ A curated directory of budgeting, expense-tracking, net-worth and investment-tra
 - [EveryDollar](https://www.everydollar.com/) - EveryDollar is a budgeting app based on Ramsey's zero-based budgeting method. It allows manual or bank-connected expense tracking and debt payoff planning. Freemium with premium features. ([Read more](/details/everydollar.md)) `Freemium` `Budgeting` `Zero-Based Budgeting` `Ramsey`
 - [Goodbudget](https://goodbudget.com/) - Goodbudget is an envelope budgeting app available on web and mobile. It supports manual transaction entry and household budget sharing without requiring bank syncing. Freemium. ([Read more](/details/goodbudget.md)) `Freemium` `Budgeting` `Envelope Method` `Manual Entry`
 - [Lunch Money](https://lunchmoney.app/) - Lunch Money is a budgeting and expense-tracking app with multi-currency support and shared budgets. It imports transactions via bank connections or CSV and emphasizes manual control. Paid subscription. ([Read more](/details/lunch-money.md)) `Paid` `Budgeting` `Multi-Currency` `Shared Budgets`
+- [MaliMoney](https://malimoney.com/) - MaliMoney is a personal-finance voice AI. You link your US bank accounts read-only through Plaid, then ask questions out loud or by text, and Mali answers by voice in real time. It includes 30+ calculators for retirement, Social Security, Roth conversions, debt payoff and FIRE. Freemium, with a free no-signup sample. ([Read more](/details/malimoney.md)) `Freemium` `Budgeting` `Bank Sync` `Expense Tracking` `Retirement Planning`
+- [Moedux](https://www.moedux.com/?utm_source=everworks&utm_medium=directory&utm_campaign=awesome-personal-finance) - Moedux is a Brazilian (pt-BR) personal-finance app that turns transactions, bills and spending estimates into a readable cash-flow diagnosis: it projects the date your balance reaches zero (Mar Vermelho) and the next action to take. Free one-click sample without signup; 14-day full-access trial with no credit card. ([Read more](/details/moedux.md)) `Paid` `Freemium` `Budgeting` `Expense Tracking`
 - [Monarch Money](https://www.monarchmoney.com/) - Monarch Money is a web and mobile budgeting and net-worth tracking platform. It aggregates financial accounts, supports custom budgets, and provides investment performance reporting. It is a paid subscription service. ([Read more](/details/monarch-money.md)) `Paid` `Budgeting` `Net Worth` `Bank Sync`
 - [Moneydance](https://moneydance.com/) - Moneydance is a desktop personal finance application for budgeting, bill payment, and investment tracking. It supports online banking and multiple currencies. One-time purchase license. ([Read more](/details/moneydance.md)) `Paid` `Desktop` `Bank Sync` `Investment Tracking`
 - [Quicken Simplifi](https://www.quicken.com/simplifi) - Simplifi by Quicken is a web and mobile budgeting app that tracks spending, bills, and savings goals. It syncs with bank accounts and provides customizable watchlists. Paid subscription. ([Read more](/details/quicken-simplifi.md)) `Paid` `Budgeting` `Expense Tracking` `Bank Sync`
